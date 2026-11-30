@@ -54,6 +54,8 @@ export function ExportPostVisual({ post }: { post: SocialPost }) {
       const dataUrl = await toPng(node, {
         width: POST_EXPORT_WIDTH,
         height: POST_EXPORT_HEIGHT,
+        canvasWidth: POST_EXPORT_WIDTH,
+        canvasHeight: POST_EXPORT_HEIGHT,
         pixelRatio: 1,
         cacheBust: true,
         backgroundColor: "#ffffff",
@@ -81,8 +83,16 @@ export function ExportPostVisual({ post }: { post: SocialPost }) {
         <PostVisual post={post} />
       </div>
 
-      <div className="pv-export-stage" ref={exportRef} aria-hidden>
-        <div className="pv-frame pv-frame--export">
+      <div
+        className="pv-export-stage"
+        ref={exportRef}
+        aria-hidden
+        style={{ width: POST_EXPORT_WIDTH, height: POST_EXPORT_HEIGHT }}
+      >
+        <div
+          className="pv-frame pv-frame--export"
+          style={{ width: POST_EXPORT_WIDTH, height: POST_EXPORT_HEIGHT }}
+        >
           <PostVisual post={post} />
         </div>
       </div>

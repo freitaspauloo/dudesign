@@ -1,0 +1,47 @@
+/*
+  Original templates are the 2x photos sent in chat. They stay fixed.
+  Notion sheet photos are inspiration only, never final artwork.
+  A later print is applied only when a template is named, in that template's style.
+
+  Every template and final post exports at the Instagram feed size: 1080×1350.
+  Sizes below are container-query units (cqi), so the preview and the export match.
+  --tpl-dot-* must stay in step with DOT in PostTemplates.tsx.
+*/
+.pv-tpl {
+  --tpl-frame: #1c1c1c;
+  --tpl-ink: #111418;
+  --tpl-sheet: #151515;
+  --tpl-radius: 2.96cqi;
+  --tpl-pixel-canvas: #05070c;
+  --tpl-pixel-blue: #3177ff;
+  --tpl-pixel-grey: #9aa1ac;
+  --tpl-pixel-word: #ffffff;
+  --tpl-dot-pitch: 30.5;
+  --tpl-dot-radius: 12.4;
+  --tpl-dot-track: 126;
+}
+
+.pv-tpl--pixel {
+  background: var(--tpl-frame);
+}
+
+.pv-pixel-cover {
+  border-radius: var(--tpl-radius);
+  background-color: var(--tpl-pixel-canvas);
+}
+
+.pv-pixel-cover__brand span {
+  color: var(--tpl-pixel-word);
+}
+
+.pv-pixel-cover__dots {
+  color: var(--tpl-pixel-grey);
+}
+
+.pv-pixel-cover__dots--lead {
+  color: var(--tpl-pixel-blue);
+}
+
+.pv-pixel-cover__dots circle {
+  fill: currentColor;
+}

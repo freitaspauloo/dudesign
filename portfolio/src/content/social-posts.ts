@@ -24,6 +24,7 @@ export type SocialPost = {
   portfolioImage?: string;
 };
 
+/** Instagram feed portrait. Every template and final post exports at this exact size. */
 export const POST_EXPORT_WIDTH = 1080;
 export const POST_EXPORT_HEIGHT = 1350;
 

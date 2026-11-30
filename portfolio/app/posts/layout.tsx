@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { GeistPixelSquare } from "geist/font/pixel";
 import "../posts.css";
+import "../post-templates.css";
 
 export const metadata: Metadata = {
   title: "Posts",

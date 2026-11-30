@@ -402,9 +402,13 @@ html:has(.posts-root) .page-main {
   z-index: 2147483647;
 }
 
+.pv-export-stage,
 .pv-frame--export {
   width: 1080px;
   height: 1350px;
+}
+
+.pv-frame--export {
   aspect-ratio: auto;
   overflow: hidden;
   outline: none;
@@ -1119,7 +1123,7 @@ html:has(.posts-root) .page-main {
 }
 
 .pv-tpl--pixel {
-  background: #1c1c1c;
+  background: var(--tpl-frame, #1c1c1c);
 }
 
 .pv-tpl--sheet {
@@ -1353,7 +1357,7 @@ html:has(.posts-root) .page-main {
 
 .pv-pixel-cover {
   position: relative;
-  background-color: #05070c;
+  background-color: var(--tpl-pixel-canvas, #05070c);
   background-repeat: repeat;
   background-size: 50% auto;
 }
@@ -1379,7 +1383,7 @@ html:has(.posts-root) .page-main {
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.04em;
-  color: #fff;
+  color: var(--tpl-pixel-word, #fff);
 }
 
 .pv-pixel-cover__type {

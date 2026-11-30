@@ -74,7 +74,7 @@ export default async function SocialPostPage({ params }: PageProps) {
             </div>
 
             <p className="post-note">
-              Export PNG at 1080 x 1350. Paste the caption. Portfolio posts use
+              Export PNG is exactly 1080 × 1350. Paste the caption. Portfolio posts use
               the device frame. Process posts are week 1 / 4 / 7.
             </p>
           </div>

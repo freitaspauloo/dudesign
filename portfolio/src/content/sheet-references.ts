@@ -23,6 +23,12 @@ export const sheetReferences: SheetReference[] = [
   { id: "recent", name: "Recent", url: "https://recent.design/" },
 ];
 
+export function sheetReferenceCaption(): string {
+  return [...sheetReferences, ...sheetExampleSources]
+    .map((ref) => `${ref.name} — ${ref.url}`)
+    .join("\n");
+}
+
 export const sheetExampleSources: SheetReference[] = [
   { id: "sixtyfour", name: "Sixtyfour", url: "https://72pt.app/font/sixtyfour" },
   { id: "paperlogy", name: "Paperlogy", url: "https://72pt.app/font/paperlogy" },

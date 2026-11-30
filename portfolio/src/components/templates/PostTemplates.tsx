@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { assetPath } from "@/src/lib/asset-path";
 
 /** Fixed originals from the 2x chat photos. Notion photos are inspiration only. Export is 1080×1350. */
@@ -10,6 +11,7 @@ type SourceFadeProps = {
 type TitleCardProps = {
   title: string;
   description: string;
+  media?: ReactNode;
 };
 
 type UrlProps = {
@@ -79,15 +81,56 @@ export function SourceFadeTemplate({ label, url }: SourceFadeProps) {
   );
 }
 
-export function TitleCardTemplate({ title, description }: TitleCardProps) {
+export function TitleCardTemplate({ title, description, media }: TitleCardProps) {
   return (
     <div className="pv-fill pv-tpl pv-tpl--sheet">
       <div className="pv-titlecard">
-        <div className="pv-titlecard__media" />
+        <div className="pv-titlecard__media">{media}</div>
         <div className="pv-titlecard__copy">
           <h2>{title}</h2>
           <p>{description}</p>
         </div>
+      </div>
+    </div>
+  );
+}
+
+/** CSS stand-in for the moodboard print. Edit the tiles in post-templates.css. */
+export function MoodboardMedia() {
+  return (
+    <div className="pv-mood">
+      <p className="pv-mood__chip">Moodboards</p>
+      <div className="pv-mood__grid">
+        <article className="pv-mood__q">
+          <p>What questions are your competitors most scared to ask?</p>
+          <i aria-hidden="true" />
+        </article>
+        <article className="pv-mood__map">
+          <span>San Francisco</span>
+        </article>
+        <article className="pv-mood__chat">
+          <p>Pricing review</p>
+          <p>14:19</p>
+        </article>
+        <article className="pv-mood__iso" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+        </article>
+        <article className="pv-mood__film">
+          <span>Off the ship</span>
+        </article>
+        <article className="pv-mood__file">
+          <span />
+          <p>studio-shoot-04.jpg</p>
+          <small>1.8 MB/s · 4 s left</small>
+        </article>
+        <article className="pv-mood__globe" aria-hidden="true" />
+        <article className="pv-mood__folds" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+        </article>
       </div>
     </div>
   );

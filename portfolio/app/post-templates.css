@@ -45,3 +45,288 @@
 .pv-pixel-cover__dots circle {
   fill: currentColor;
 }
+
+/*
+  Final post on the title card. Edit colors and type here.
+  The empty Vibrant Design card does not use these rules.
+*/
+.pv-mood {
+  --mood-paper: #f3f2ef;
+  --mood-ink: #161616;
+  --mood-chip: #2f6bff;
+  position: relative;
+  height: 100%;
+  background: var(--mood-paper);
+  overflow: hidden;
+}
+
+.pv-mood__chip {
+  position: absolute;
+  z-index: 2;
+  top: 38%;
+  left: 1.2cqi;
+  margin: 0;
+  padding: 0.7cqi 1.3cqi;
+  border-radius: 999px;
+  background: var(--mood-chip);
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: 1.35cqi;
+  font-weight: 650;
+  line-height: 1;
+}
+
+.pv-mood__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 0.82fr;
+  grid-template-rows: 0.85fr 1.05fr 0.9fr 0.72fr;
+  gap: 1.15cqi;
+  height: 100%;
+  padding: 1.3cqi;
+}
+
+.pv-mood__grid > * {
+  min-width: 0;
+  min-height: 0;
+  border-radius: 1.5cqi;
+  overflow: hidden;
+}
+
+.pv-mood__q {
+  grid-column: 1;
+  grid-row: 1;
+  position: relative;
+  background: #d7d2cb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pv-mood__q p {
+  width: 58%;
+  margin: 0;
+  padding: 1.3cqi 1.1cqi;
+  border-radius: 0.7cqi;
+  background: #fff;
+  color: var(--mood-ink);
+  font-family: var(--font-sans);
+  font-size: 1.25cqi;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+.pv-mood__q i {
+  position: absolute;
+  width: 2.2cqi;
+  height: 2.4cqi;
+  margin-top: 4.2cqi;
+  background:
+    linear-gradient(#ffb000, #ffb000) 0 0 / 40% 45% no-repeat,
+    linear-gradient(#ff4d2e, #ff4d2e) 45% 20% / 55% 80% no-repeat;
+}
+
+.pv-mood__map {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  background:
+    radial-gradient(circle at 30% 40%, #3a3a3a 0 0.35cqi, transparent 0.4cqi),
+    radial-gradient(circle at 62% 28%, #fff 0 0.4cqi, transparent 0.45cqi),
+    radial-gradient(circle at 48% 62%, #d0d0d0 0 0.3cqi, transparent 0.35cqi),
+    linear-gradient(#1a1a1a, #1a1a1a);
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+  padding: 1.4cqi;
+  font-family: var(--font-sans);
+  font-size: 1.5cqi;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.pv-mood__chat {
+  grid-column: 3;
+  grid-row: 1;
+  background: #f7f7f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.6cqi;
+  padding: 1cqi;
+}
+
+.pv-mood__chat p {
+  margin: 0;
+  align-self: flex-end;
+  max-width: 80%;
+  padding: 0.55cqi 0.7cqi;
+  border-radius: 0.8cqi;
+  background: #1c1c1c;
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: 1.05cqi;
+  line-height: 1.2;
+}
+
+.pv-mood__chat p:last-child {
+  background: #eceae6;
+  color: #5c564c;
+}
+
+.pv-mood__iso {
+  grid-column: 1;
+  grid-row: 2;
+  background: #8eb4c9;
+  position: relative;
+}
+
+.pv-mood__iso span {
+  position: absolute;
+  width: 28%;
+  height: 22%;
+  border-radius: 0.4cqi;
+  background: #e7d7b1;
+  transform: rotate(18deg);
+}
+
+.pv-mood__iso span:nth-child(1) {
+  top: 22%;
+  left: 18%;
+  background: #d9854a;
+}
+
+.pv-mood__iso span:nth-child(2) {
+  top: 40%;
+  left: 38%;
+  background: #efe6d4;
+}
+
+.pv-mood__iso span:nth-child(3) {
+  top: 54%;
+  left: 22%;
+  background: #6f8f6a;
+}
+
+.pv-mood__film {
+  grid-column: 1;
+  grid-row: 3 / span 2;
+  background:
+    linear-gradient(#0e2433, #0e2433) 12% 22% / 34% 28% no-repeat,
+    linear-gradient(#d7e4ea, #d7e4ea) 52% 22% / 34% 28% no-repeat,
+    linear-gradient(#071018, #123044);
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+  padding: 1.3cqi;
+  font-family: var(--font-sans);
+  font-size: 1.35cqi;
+  font-weight: 600;
+}
+
+.pv-mood__file {
+  grid-column: 2;
+  grid-row: 3 / span 2;
+  background: #eceae6;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.2cqi;
+}
+
+.pv-mood__file span {
+  display: block;
+  height: 46%;
+  margin-bottom: 1cqi;
+  border-radius: 1cqi;
+  background:
+    radial-gradient(circle, #111 0.45cqi, transparent 0.5cqi) 0 0 / 1.15cqi 1.15cqi,
+    linear-gradient(#f4efe4, #f4efe4);
+}
+
+.pv-mood__file p,
+.pv-mood__file small {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--mood-ink);
+}
+
+.pv-mood__file p {
+  font-size: 1.25cqi;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+.pv-mood__file small {
+  margin-top: 0.35cqi;
+  font-size: 1cqi;
+  color: #6d675f;
+}
+
+.pv-mood__globe {
+  grid-column: 3;
+  grid-row: 2 / span 2;
+  background:
+    radial-gradient(circle at 50% 45%, transparent 0 28%, #2a3140 29% 30%, transparent 31%),
+    linear-gradient(#070b12, #101820);
+}
+
+.pv-mood__folds {
+  grid-column: 3;
+  grid-row: 4;
+  background: #0c0c0c;
+  position: relative;
+}
+
+.pv-mood__folds span {
+  position: absolute;
+  width: 28%;
+  height: 70%;
+  top: 15%;
+  border-radius: 0.25cqi;
+}
+
+.pv-mood__folds span:nth-child(1) {
+  left: 18%;
+  background: #ff5a36;
+  transform: rotate(-8deg);
+}
+
+.pv-mood__folds span:nth-child(2) {
+  left: 40%;
+  background: #d6ff4a;
+  transform: rotate(6deg);
+}
+
+.pv-mood__folds span:nth-child(3) {
+  left: 62%;
+  background: #c9a6ff;
+  transform: rotate(14deg);
+}
+
+.post-refs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-refs li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--posts-line);
+}
+
+.post-refs a {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
+  color: var(--posts-title);
+  text-decoration: none;
+}
+
+.post-refs span {
+  font-size: 0.95rem;
+  color: var(--posts-body);
+}

@@ -1104,69 +1104,298 @@ html:has(.posts-root) .page-main {
   top: calc(50% - 3.6155%);
 }
 
-/* Same ink margin and radius as the pixel-fonts card. */
-.pv-fill.pv-pair {
+/* 1080×1350 post templates. Ink margin matches the reference cards. */
+.pv-tpl {
   box-sizing: border-box;
-  background: #131313;
-  padding: 1.25%;
 }
 
-.pv-pair__card {
-  position: relative;
+.pv-tpl--ink {
+  background: #111418;
+  padding: 2.04%;
+}
+
+.pv-tpl--plate {
+  background: #000;
+}
+
+.pv-tpl--pixel {
+  background: #1c1c1c;
+}
+
+.pv-tpl--sheet {
+  background: #151515;
+}
+
+.pv-sourcefade,
+.pv-pillcard,
+.pv-plate,
+.pv-sourceline,
+.pv-pixel-cover {
   box-sizing: border-box;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
   height: 100%;
-  padding: 0 4.8cqi 5.4cqi;
-  border-radius: 2.962963cqi;
-  background: #c8c8c8;
+  border-radius: 2.96cqi;
   overflow: hidden;
 }
 
-.pv-pair__blur {
-  position: absolute;
-  left: -10%;
-  right: -10%;
-  bottom: -14%;
-  height: 38%;
-  background: linear-gradient(
-    180deg,
-    rgba(200, 200, 200, 0) 0%,
-    rgba(90, 90, 90, 0.28) 22%,
-    rgba(36, 36, 36, 0.72) 52%,
-    rgba(12, 12, 12, 0.94) 100%
-  );
-  filter: blur(22px);
-  pointer-events: none;
+.pv-sourcefade {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 4.2cqi 5.1cqi;
+  background: linear-gradient(180deg, #f7f7f7 0%, #a3a3a3 70%, #646464 100%);
 }
 
-.pv-pair__source {
-  position: relative;
-  z-index: 1;
+.pv-sourcefade__line {
   display: flex;
   align-items: baseline;
   justify-content: center;
-  gap: 0.7cqi;
+  gap: 0.72cqi;
+  max-width: 100%;
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 2.59cqi;
+  font-size: 2.42cqi;
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.02em;
-  color: rgba(255, 255, 255, 0.72);
-  text-align: center;
+  color: rgba(255, 255, 255, 0.76);
+  white-space: nowrap;
 }
 
-.pv-pair__slash {
-  font-weight: 400;
+.pv-sourcefade__slash {
   color: rgba(255, 255, 255, 0.55);
 }
 
-.pv-pair__source strong {
+.pv-sourcefade__line strong {
+  min-width: 0;
+  overflow: hidden;
   font-weight: 650;
   letter-spacing: -0.03em;
   color: #fff;
+  text-overflow: ellipsis;
+}
+
+.pv-titlecard {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 6.45% 2.4% 4.2%;
+}
+
+.pv-titlecard__media {
+  flex: 1 1 auto;
+  min-height: 0;
+  border-radius: 2.7cqi;
+  background: #ededed;
+}
+
+.pv-titlecard__copy {
+  padding: 5.3cqi 3.7cqi 0.4cqi;
+}
+
+.pv-titlecard__copy h2 {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 5.35cqi;
+  font-weight: 640;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+
+.pv-titlecard__copy p {
+  margin: 2.55cqi 0 0;
+  font-family: var(--font-sans);
+  font-size: 2.28cqi;
+  font-weight: 420;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  color: #9a9a9a;
+}
+
+.pv-pillcard {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 4.4cqi 4.6cqi;
+  background: #000;
+}
+
+.pv-pillcard__url {
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0;
+  padding: 2.05cqi 2.7cqi;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background:
+    linear-gradient(#000, #000) padding-box,
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.22))
+      border-box;
+  font-family: var(--font-sans);
+  font-size: 2.12cqi;
+  font-weight: 450;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pv-plate {
+  background: linear-gradient(180deg, #3a3a3a 0%, #2b2b2b 100%);
+}
+
+.pv-sourceline {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 5cqi 5.4cqi;
+  background: linear-gradient(180deg, #737373 0%, #c2c2c2 64%, #494749 100%);
+}
+
+.pv-sourceline__line {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2.5cqi;
+  max-width: 100%;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 2.45cqi;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 0.055em rgba(255, 255, 255, 0.94);
+  white-space: nowrap;
+}
+
+.pv-sourceline__line span {
+  letter-spacing: 0.16em;
+}
+
+.pv-sourceline__line strong {
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 400;
+  letter-spacing: 0.035em;
+  text-overflow: ellipsis;
+}
+
+.pv-kept {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.85% 1.75% 0;
+}
+
+.pv-kept__media {
+  flex: 1 1 auto;
+  min-height: 0;
+  border-radius: 3.5cqi;
+  background: #ededed;
+}
+
+.pv-kept__bar {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  gap: 2.2cqi;
+  align-items: end;
+  padding: 3.15cqi 2.5cqi 3.5cqi 2.8cqi;
+}
+
+.pv-kept__status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85cqi;
+  min-width: 0;
+}
+
+.pv-kept__status strong {
+  font-family: var(--font-sans);
+  font-size: 2.15cqi;
+  font-weight: 680;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #e80000;
+}
+
+.pv-kept__status span,
+.pv-kept__detail {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1.72cqi;
+  font-weight: 450;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: #f2f2f2;
+}
+
+.pv-kept__status span {
+  max-width: 100%;
+  overflow: hidden;
+  line-height: 1.15;
+  text-transform: uppercase;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pv-kept__detail {
+  justify-self: end;
+  max-width: 38cqi;
+  text-align: right;
+}
+
+.pv-pixel-cover {
+  position: relative;
+  background-color: #05070c;
+  background-repeat: repeat;
+  background-size: 50% auto;
+}
+
+.pv-pixel-cover__brand {
+  position: absolute;
+  top: 5.4%;
+  left: 5.2%;
+  display: flex;
+  align-items: center;
+  gap: 1.7cqi;
+}
+
+.pv-pixel-cover__mark {
+  width: 6.6cqi;
+  height: 6.6cqi;
+  display: block;
+}
+
+.pv-pixel-cover__brand span {
+  font-family: var(--font-geist-pixel-square), ui-monospace, monospace;
+  font-size: 4.15cqi;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+
+.pv-pixel-cover__type {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3.4cqi;
+}
+
+.pv-pixel-cover__dots {
+  display: block;
+  width: auto;
+  height: 10.6cqi;
 }
 
 .pv-specimen {

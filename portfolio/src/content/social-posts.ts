@@ -1,3 +1,10 @@
+import {
+  sheetExampleSources,
+  sheetReferenceCaption,
+  sheetReferences,
+  type SheetReference,
+} from "@/src/content/sheet-references";
+
 export type SocialChannel = "LinkedIn" | "X" | "Instagram";
 export type SocialFormat =
   | "Offer"
@@ -22,6 +29,8 @@ export type SocialPost = {
   linkedin: string;
   x: string;
   portfolioImage?: string;
+  /** Sheet sources that stay attached when a print fills a template. */
+  references?: SheetReference[];
 };
 
 /** Instagram feed portrait. Every template and final post exports at this exact size. */
@@ -268,6 +277,23 @@ https://www.example.example.example.`,
     linkedin: `pixel
 fonts`,
     x: `pixel fonts`,
+  },
+  {
+    slug: "moodboards",
+    number: "18",
+    title: "Moodboards",
+    date: "2026-11-30",
+    kind: "process",
+    format: "Case",
+    channels: ["Instagram"],
+    visual:
+      "Title card. CSS moodboard in the media well, from the example print. 1080 × 1350.",
+    references: [...sheetReferences, ...sheetExampleSources],
+    linkedin: `Moodboards.
+Videos and UI shots.
+
+${sheetReferenceCaption()}`,
+    x: `Moodboards. Videos and UI shots.`,
   },
 ];
 

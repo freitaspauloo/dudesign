@@ -3,6 +3,7 @@ import { FeaturePairPost } from "@/src/components/FeaturePairPost";
 import { PixelFontsPost } from "@/src/components/PixelFontsPost";
 import {
   KeptTemplate,
+  MoodboardMedia,
   PixelCoverTemplate,
   PlateTemplate,
   SourceLineTemplate,
@@ -70,6 +71,14 @@ function visualFor(post: SocialPost) {
     case "frameline-pixel-fonts":
       return (
         <PixelCoverTemplate wordmark="Frameline.ai" pixel="Pixel" fonts="fonts" />
+      );
+    case "moodboards":
+      return (
+        <TitleCardTemplate
+          title="Moodboards"
+          description="Videos and UI shots."
+          media={<MoodboardMedia />}
+        />
       );
     default:
       return null;

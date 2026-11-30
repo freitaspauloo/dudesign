@@ -1,6 +1,14 @@
 import type { SocialPost } from "@/src/content/social-posts";
 import { FeaturePairPost } from "@/src/components/FeaturePairPost";
 import { PixelFontsPost } from "@/src/components/PixelFontsPost";
+import {
+  KeptTemplate,
+  PixelCoverTemplate,
+  PlateTemplate,
+  SourceLineTemplate,
+  SourcePillTemplate,
+  TitleCardTemplate,
+} from "@/src/components/templates/PostTemplates";
 import { assetPath } from "@/src/lib/asset-path";
 
 type PostVisualProps = {
@@ -31,6 +39,38 @@ function visualFor(post: SocialPost) {
       return <PixelFontsPost />;
     case "use-warp-everywhere":
       return <FeaturePairPost />;
+    case "vibrant-design":
+      return (
+        <TitleCardTemplate
+          title="Vibrant Design"
+          description="Site de inspiração de design com posts do X e sites recentes"
+        />
+      );
+    case "source-pill":
+      return (
+        <SourcePillTemplate url="https://example.example.example.example.example.example.example.example" />
+      );
+    case "plate":
+      return <PlateTemplate />;
+    case "source-line":
+      return (
+        <SourceLineTemplate
+          label="Source"
+          url="https://www.example.example.example."
+        />
+      );
+    case "kept":
+      return (
+        <KeptTemplate
+          status="Kept"
+          url="https://www.example.example.example."
+          detail="example.example.example.example.example.example.example.example."
+        />
+      );
+    case "frameline-pixel-fonts":
+      return (
+        <PixelCoverTemplate wordmark="Frameline.ai" pixel="Pixel" fonts="fonts" />
+      );
     default:
       return null;
   }

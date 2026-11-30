@@ -6,6 +6,11 @@
  * Photos on this sheet are style examples only. They are not final artwork.
  * A later print is placed on the template that is named, in that template's style.
  * Every export is the Instagram feed size, 1080×1350.
+ * After a template, post, or preview is done, serve it on the local dev server.
+ * When a post is confirmed ready, export the 1080×1350 PNG for the user to keep.
+ * Do not export a post before that confirmation.
+ * A print is cropped and framed in the template that reads best. Every detail stays.
+ * The only image change allowed is an upscale so the type is easier to read.
  *
  * `sheetReferences` is the link list on the page. It stays in full.
  * `sheetExampleSources` are the links written inside the example images.

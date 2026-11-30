@@ -281,19 +281,19 @@ fonts`,
   {
     slug: "moodboards",
     number: "18",
-    title: "Moodboards",
+    title: "Best of the internet",
     date: "2026-11-30",
     kind: "process",
     format: "Case",
     channels: ["Instagram"],
     visual:
-      "Title card. CSS moodboard in the media well, from the example print. 1080 × 1350.",
+      "Title card. Cropped print in the media well, upscaled, details unchanged. 1080 × 1350.",
     references: [...sheetReferences, ...sheetExampleSources],
-    linkedin: `Moodboards.
-Videos and UI shots.
+    linkedin: `Best of the internet.
+Curated websites, sections, launch videos and UI shots.
 
 ${sheetReferenceCaption()}`,
-    x: `Moodboards. Videos and UI shots.`,
+    x: `Best of the internet. Curated websites, sections, launch videos and UI shots.`,
   },
 ];
 

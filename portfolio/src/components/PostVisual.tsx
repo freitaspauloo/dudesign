@@ -2,6 +2,7 @@ import type { SocialPost } from "@/src/content/social-posts";
 import { FeaturePairPost } from "@/src/components/FeaturePairPost";
 import { PixelFontsPost } from "@/src/components/PixelFontsPost";
 import {
+  FramelineBitBar,
   KeptTemplate,
   MoodboardMedia,
   PixelCoverTemplate,
@@ -75,9 +76,10 @@ function visualFor(post: SocialPost) {
     case "moodboards":
       return (
         <TitleCardTemplate
-          title="Moodboards"
-          description="Videos and UI shots."
+          title="Best of the internet"
+          description="Curated websites, sections, launch videos and UI shots."
           media={<MoodboardMedia />}
+          bar={<FramelineBitBar />}
         />
       );
     default:

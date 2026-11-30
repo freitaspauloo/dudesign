@@ -1,5 +1,7 @@
 import { assetPath } from "@/src/lib/asset-path";
 
+/** Fixed originals from the 2x chat photos. Notion photos are inspiration only. Export is 1080×1350. */
+
 type SourceFadeProps = {
   label: string;
   url: string;
@@ -30,6 +32,9 @@ type PixelCoverProps = {
   pixel: string;
   fonts: string;
 };
+
+/** Match --tpl-dot-pitch, --tpl-dot-radius, and --tpl-dot-track in post-templates.css. */
+const DOT = { pitch: 30.5, radius: 12.4, tracking: 126 };
 
 const DOT_GLYPHS: Record<string, string[]> = {
   P: ["####.", "#...#", "#...#", "####.", "#....", "#....", "#...."],
@@ -148,18 +153,16 @@ export function PixelCoverTemplate({ wordmark, pixel, fonts }: PixelCoverProps) 
           <span>{wordmark}</span>
         </div>
         <div className="pv-pixel-cover__type">
-          <DotWord text={pixel} color="#3177ff" />
-          <DotWord text={fonts} color="#9aa1ac" />
+          <DotWord text={pixel} lead />
+          <DotWord text={fonts} />
         </div>
       </div>
     </div>
   );
 }
 
-function DotWord({ text, color }: { text: string; color: string }) {
-  const pitch = 30.5;
-  const radius = 12.4;
-  const tracking = 126;
+function DotWord({ text, lead = false }: { text: string; lead?: boolean }) {
+  const { pitch, radius, tracking } = DOT;
   const dots: { cx: number; cy: number }[] = [];
   let cursor = 0;
 
@@ -182,12 +185,12 @@ function DotWord({ text, color }: { text: string; color: string }) {
 
   return (
     <svg
-      className="pv-pixel-cover__dots"
+      className={lead ? "pv-pixel-cover__dots pv-pixel-cover__dots--lead" : "pv-pixel-cover__dots"}
       viewBox={`${-radius} ${-radius} ${width + radius * 2} ${height + radius * 2}`}
       aria-hidden="true"
     >
       {dots.map((dot) => (
-        <circle key={`${dot.cx}-${dot.cy}`} cx={dot.cx} cy={dot.cy} r={radius} fill={color} />
+        <circle key={`${dot.cx}-${dot.cy}`} cx={dot.cx} cy={dot.cy} r={radius} />
       ))}
     </svg>
   );

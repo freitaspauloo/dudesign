@@ -10,6 +10,7 @@
  * When a post is confirmed ready, export the 1080×1350 PNG for the user to keep.
  * Do not export a post before that confirmation.
  * A print is cropped and framed in the template that reads best. Every detail stays.
+ * Title and subtitle copy comes from the matching Notion reference template.
  * The only image change allowed is an upscale so the type is easier to read.
  *
  * `sheetReferences` is the link list on the page. It stays in full.

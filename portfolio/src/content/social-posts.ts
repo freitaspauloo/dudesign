@@ -281,7 +281,7 @@ fonts`,
   {
     slug: "moodboards",
     number: "18",
-    title: "Best of the internet",
+    title: "Vibrant Design",
     date: "2026-11-30",
     kind: "process",
     format: "Case",
@@ -289,11 +289,11 @@ fonts`,
     visual:
       "Title card. Cropped print in the media well, upscaled, details unchanged. 1080 × 1350.",
     references: [...sheetReferences, ...sheetExampleSources],
-    linkedin: `Best of the internet.
-Curated websites, sections, launch videos and UI shots.
+    linkedin: `Vibrant Design.
+Site de inspiração de design com posts do X e sites recentes.
 
 ${sheetReferenceCaption()}`,
-    x: `Best of the internet. Curated websites, sections, launch videos and UI shots.`,
+    x: `Vibrant Design. Site de inspiração de design com posts do X e sites recentes.`,
   },
 ];
 

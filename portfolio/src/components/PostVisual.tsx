@@ -76,8 +76,8 @@ function visualFor(post: SocialPost) {
     case "moodboards":
       return (
         <TitleCardTemplate
-          title="Best of the internet"
-          description="Curated websites, sections, launch videos and UI shots."
+          title="Vibrant Design"
+          description="Site de inspiração de design com posts do X e sites recentes"
           media={<MoodboardMedia />}
           bar={<FramelineBitBar />}
         />

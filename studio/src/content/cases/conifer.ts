@@ -82,7 +82,7 @@ export const conifer: CaseStudy = {
       body: [
         "Michael's brief started as a homepage: keep the ASCII, fix the buttons, and make the value obvious in five seconds. The page at the time buried the install. The product moved while that page was in progress, so the page became the way into Parallax.",
         "It opens on the product. All your agents, one place, then the download. The close repeats the offer on the banner: $50 of Conifer credit and 5 free reviews with a GitHub signup. The Mac build is notarized. Linux is on the same release.",
-        "I designed and built that page in code. It is the current design in the Conifer workspace. conifer.build carries Conifer's own marketing site.",
+        "We designed and built that page in code. It is the current design in the Conifer workspace. conifer.build carries Conifer's own marketing site.",
       ],
       visualsLayout: "full",
       visuals: [

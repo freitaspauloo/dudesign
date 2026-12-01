@@ -6,6 +6,8 @@ import { site } from "@/src/content/site";
 export const metadata: Metadata = {
   title: "Résumé",
   description: "Paulo Freitas, Senior Product Designer, AI/SaaS",
+  /* Personal résumé: reachable by direct link, kept out of search. */
+  robots: { index: false, follow: false },
 };
 
 export default function ResumePage() {
@@ -16,12 +18,12 @@ export default function ResumePage() {
         <Link href={resume.pdfPath}>download the PDF</Link> for applications.
       </p>
 
-      <h1>{site.name}</h1>
+      <h1>Paulo Freitas</h1>
       <p className="resume-title">{resume.title}</p>
       <p className="resume-meta">
         United States ·{" "}
         <a href={`mailto:${site.email}`}>{site.email}</a> ·{" "}
-        <a href={site.linkedin}>linkedin.com/in/freitas-pauloo</a> ·{" "}
+        <a href={site.linkedin}>{site.linkedin.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, "")}</a> ·{" "}
         <a href={site.url}>{site.domain}</a>
       </p>
 

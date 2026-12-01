@@ -30,13 +30,20 @@ body {
   --frame-pad-x: clamp(1rem, 3vw, 2.5rem);
   --frame-bar-pad-x: clamp(1rem, 3vw, 2.5rem);
   --frame-ink: #32404f;
-  --frame-ink-soft: rgb(50 64 79 / 0.34);
+  /* Meta text only (years, indexes, roles). Paragraphs use --frame-body. */
+  --frame-ink-soft: rgb(50 64 79 / 0.6);
   --frame-title: #0a0a0a;
   --frame-body: #6b7280;
   --frame-meta: #8a8a8a;
   --frame-line: #ddddda;
   --frame-media: #dedede;
   --frame-border: rgb(0 0 0 / 0.1);
+  /* Studio site rhythm + type scale (see "Consistency layer" at the end). */
+  --frame-section-y: clamp(4.5rem, 9vw, 8rem);
+  --frame-aside: clamp(4.5rem, 14vw, 12.25rem);
+  --frame-aside-gap: clamp(2rem, 4vw, 3.5rem);
+  --t-frame-title: clamp(2.25rem, 4.15vw, 3.75rem);
+  --t-frame-section: clamp(1.875rem, 3.2vw, 2.75rem);
   --case-accent: #e8622a;
 
   --space-1: 0.5rem;
@@ -4378,7 +4385,7 @@ a.frame-hero__company {
   color: var(--frame-ink-soft);
 }
 
-.frame-contact a {
+.frame-contact a:not(.btn) {
   color: inherit;
 }
 
@@ -4629,6 +4636,246 @@ a.frame-hero__company {
 .frame-engagement__track h4,
 .frame-feedback p {
   font-family: var(--font-suisse), "Suisse Int'l", sans-serif;
+}
+
+/* ------------------------------------------------------------------------
+   Consistency layer for the studio site. One section rhythm, one content
+   column, one page-title size, one section-heading size, one eyebrow style,
+   one button shape, and readable body grey. Kept last so it wins over the
+   older per-section values above.
+   ------------------------------------------------------------------------ */
+
+/* Homepage rhythm: every section opens with the same space, none closes. */
+.frame-home > section {
+  padding-top: var(--frame-section-y);
+  padding-bottom: 0;
+  border-top: 0;
+}
+
+.frame-home > .frame-work {
+  padding-top: var(--frame-section-y);
+  padding-bottom: 0;
+}
+
+.frame-home > .frame-hero {
+  min-height: 0;
+  padding-top: clamp(2rem, 6vw, 5rem);
+}
+
+.frame-home > .frame-feedback {
+  margin-top: var(--frame-section-y);
+  padding-block: var(--frame-section-y);
+}
+
+.frame-home > .frame-contact {
+  padding-bottom: var(--frame-section-y);
+}
+
+.frame-enterprise {
+  gap: var(--frame-section-y);
+}
+
+.frame-engagement {
+  padding: 0;
+}
+
+.frame-engagement > .frame-marquee {
+  margin-block: 0 calc(var(--frame-section-y) - 4.75rem);
+}
+
+/* One content column: statement, quote and founder story start together. */
+@media (min-width: 801px) {
+  .frame-proposal {
+    grid-template-columns: var(--frame-aside) minmax(0, 1fr);
+    column-gap: var(--frame-aside-gap);
+  }
+
+  .frame-feedback {
+    padding-inline: var(--frame-pad-x);
+  }
+
+  .frame-feedback figure {
+    margin-left: calc(var(--frame-aside) + var(--frame-aside-gap));
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 961px) {
+  .frame-enterprise__layout {
+    grid-template-columns: var(--frame-aside) minmax(0, 1fr);
+    column-gap: var(--frame-aside-gap);
+  }
+}
+
+/* Client logos: an even 3 x 2 grid once the row has to wrap. */
+@media (max-width: 960px) {
+  .frame-logo-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-items: start;
+    gap: 1.5rem 1rem;
+  }
+}
+
+/* Inner pages: page-main already has the gutter, so sections don't add one. */
+.page--frame .page-main:not(:has(.frame-home)) :is(.frame-how, .fit-form) {
+  padding-inline: 0;
+}
+
+.page--frame .page-main:not(:has(.frame-home)) .frame-how {
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.page--frame .page-main:not(:has(.frame-home)) .frame-how ul {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.page--frame .page-main:not(:has(.frame-home)) .frame-how li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: var(--t-body);
+  line-height: 1.5;
+  color: var(--frame-title);
+}
+
+.page--frame .page-main:not(:has(.frame-home)) .frame-how li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 0.5rem;
+  height: 1px;
+  background: var(--frame-meta);
+}
+
+.page--frame .page-main:not(:has(.frame-home)) .frame-how p {
+  margin: 0;
+  max-width: 42rem;
+  font-size: var(--t-body);
+  line-height: 1.6;
+  color: var(--frame-body);
+}
+
+.page-intro--frame .btn {
+  margin-top: 1.5rem;
+}
+
+/* Page titles: one size everywhere (hero, inner pages, case studies, resume). */
+.frame-hero__title,
+.page--frame .page-intro--frame h1,
+.page--frame .case-study__display-title,
+.page--frame .resume-page h1 {
+  font-size: var(--t-frame-title);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+/* Section headings: one step below page titles. */
+.frame-proposal__copy,
+.frame-how h2,
+.frame-tools h2,
+.frame-contact h2,
+.frame-sprint-cta h2,
+.frame-enterprise__headline,
+.frame-engagement__intro h3,
+.frame-work--index > h2 {
+  font-size: var(--t-frame-section);
+}
+
+.frame-proposal h2,
+.frame-how h2,
+.frame-tools h2,
+.frame-contact h2,
+.frame-sprint-cta h2,
+.frame-enterprise__headline,
+.frame-engagement__intro h3,
+.frame-work--index > h2 {
+  font-family: var(--font-suisse), "Suisse Int'l", sans-serif;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--frame-title);
+}
+
+.frame-work--index > h2 {
+  margin: 0 0 1.75rem;
+  padding-top: var(--frame-section-y);
+}
+
+/* Eyebrows: one mono label style. */
+.page--frame .case-study__eyebrow,
+.page--frame .case-study__fact-label,
+.case-gallery__title,
+.frame-engagement__eyebrow,
+.frame-fun__label,
+.page--frame .resume-block h2 {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--t-meta);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--frame-meta);
+}
+
+/* Buttons: one square shape, matching the header CTA. */
+.btn {
+  border-radius: 0;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.frame-bar__cta {
+  padding: 10px 14px;
+  line-height: 1;
+}
+
+/* Footer credit matches the uppercase header/footer bar type. */
+.frame-bar__credit {
+  font-size: 1rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+/* Headings: balance lines so a single word never sits alone. */
+.frame-hero__title,
+.page--frame .page-intro--frame h1,
+.page--frame .case-study__display-title,
+.frame-proposal h2,
+.frame-feedback p,
+.frame-how h2,
+.frame-contact h2,
+.frame-sprint-cta h2,
+.frame-enterprise__headline,
+.frame-engagement__intro h3 {
+  text-wrap: balance;
+}
+
+/* Homepage close: booking button, then the email as the quieter option. */
+.frame-contact__cta {
+  margin-top: 1.75rem;
+}
+
+.frame-contact p.frame-contact__alt {
+  margin-top: 1rem;
+  font-size: var(--t-small);
+}
+
+/* Body copy: readable grey (≈4.8:1) instead of the 34% tint. */
+.frame-hero__status,
+.frame-enterprise__copy p,
+.frame-how__list p,
+.frame-contact p,
+.frame-promises p,
+.case-study__surface,
+.page--frame .case-study__subtitle {
+  color: var(--frame-body);
 }
 
 @media print {

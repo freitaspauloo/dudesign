@@ -80,7 +80,7 @@ export const frameline: CaseStudy = {
       id: "process",
       title: "Process",
       body: [
-        "I defined Frameline as a commercial surface & materials system: typed React components, token-bound, production-safe, with a live configurator and plain-language licensing.",
+        "We defined Frameline as a commercial surface & materials system: typed React components, token-bound, production-safe, with a live configurator and plain-language licensing.",
         "Discovery Phase 01 focused on Gate 01 evidence, waitlist, willingness-to-pay, and install intent, before locking commerce architecture.",
         "The catalog includes screen templates (e.g. Softwave hero and feature cards) that demonstrate how materials compose into real product surfaces, not isolated demos.",
         "Built with Next.js App Router, WebGL shaders, and a solo-operable publishing pipeline so each new material ships in hours, not days.",
@@ -91,12 +91,12 @@ export const frameline: CaseStudy = {
       title: "Outcome",
       body: [
         "Live product at frameline.ai with a growing material catalog, configurator, and discovery instrumentation in place.",
-        "Frameline doubles as portfolio proof: I own the full narrative from problem definition through shipped code.",
+        "Frameline doubles as portfolio proof: we own the full narrative from problem definition through shipped code.",
       ],
     },
     {
       id: "reflection",
-      title: "What I'd do differently",
+      title: "What we'd do differently",
       body: [
         "Publish fewer materials earlier with stronger before/after case studies, buyers need to see transformation on a real app shell, not just the material in isolation.",
       ],

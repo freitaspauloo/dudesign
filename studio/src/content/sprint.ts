@@ -22,6 +22,22 @@ export const sprintPromises = [
   },
 ];
 
+/** Homepage "How we work" items 04 to 06: principles, not sprint steps. */
+export const sprintPrinciples = [
+  {
+    title: "One surface at a time.",
+    body: "We take the one part of your product that has to be obvious and finish it, instead of touching everything a little.",
+  },
+  {
+    title: "Senior the whole way.",
+    body: "No handoff to a junior team after kickoff. The people on your fit call are the people designing and building.",
+  },
+  {
+    title: "Say no early.",
+    body: "If the surface is wrong for two weeks, you hear it on the fit call, not on day ten.",
+  },
+];
+
 export const sprintBelief = {
   line: "The interface shouldn't take a quarter.",
   body: `So we run AI Product Sprints: two weeks, ${site.price}, shipped in the product.`,

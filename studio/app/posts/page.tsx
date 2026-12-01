@@ -16,8 +16,7 @@ export default function PostsHubPage() {
         <h1 className="posts-h1">I&apos;m Paulo, a product designer who engineers.</h1>
         <p className="posts-lead">
           I design complex product surfaces and ship them in code. Visuals
-          here. Copy ready to paste. The YC work stays unnamed until you want
-          the name public.
+          here. Copy ready to paste.
         </p>
         <div className="posts-grid">
           {socialPosts

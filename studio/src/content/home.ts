@@ -56,18 +56,18 @@ export const homeTimeline: HomeTimelineEntry[] = [
   },
   {
     year: "2024",
-    company: "Ford",
-    role: "OEM wrap program",
-    href: "/work/ford",
+    company: "Afeela",
+    role: "EV personalization platform",
+    href: "/work/afeela",
     preview: {
-      src: "/work/cases/ford/01.webp",
-      alt: "Ford wrap configurator on a laptop",
+      src: "/work/cases/afeela/01.webp",
+      alt: "Afeela Model 1 configurator",
     },
   },
   {
     year: "2024",
     company: "3M Films",
-    role: "Zeno showroom platform",
+    role: "Showroom 3D software",
     href: "/work/3m-films",
     preview: {
       src: "/work/cases/3m-films/01.webp",
@@ -75,13 +75,13 @@ export const homeTimeline: HomeTimelineEntry[] = [
     },
   },
   {
-    year: "2023–25",
-    company: "Afeela",
-    role: "Sony + Honda EV venture",
-    href: "/work/afeela",
+    year: "2024",
+    company: "Ford",
+    role: "OEM-aftermarket program",
+    href: "/work/ford",
     preview: {
-      src: "/work/cases/afeela/01.webp",
-      alt: "Afeela Model 1 configurator",
+      src: "/work/cases/ford/01.webp",
+      alt: "Ford wrap configurator on a laptop",
     },
   },
 ];
@@ -126,6 +126,19 @@ export const homeFeaturedProjects: HomeFeaturedProject[] = [
     },
   },
   {
+    title: "EV personalization platform",
+    client: "Afeela",
+    href: "/work/afeela",
+    logos: [
+      { src: "/work/logos/sony.svg", alt: "Sony" },
+      { src: "/work/logos/honda.svg", alt: "Honda", mark: true },
+    ],
+    image: {
+      src: "/work/cases/afeela/01.webp",
+      alt: "Afeela Model 1 configurator, paint, personalize, and live vehicle preview",
+    },
+  },
+  {
     title: "Showroom 3D software",
     client: "Films",
     href: "/work/3m-films",
@@ -133,20 +146,6 @@ export const homeFeaturedProjects: HomeFeaturedProject[] = [
     image: {
       src: "/work/cases/3m-films/01.webp",
       alt: "3M Zeno kiosk, 3D wrap visualizer on shop-floor hardware",
-    },
-  },
-  {
-    title: "EV personalization platform",
-    client: "Afeela",
-    href: "/work/afeela",
-    logos: [
-      { src: "/work/logos/afeela.svg", alt: "Afeela" },
-      { src: "/work/logos/sony.svg", alt: "Sony" },
-      { src: "/work/logos/honda.svg", alt: "Honda", mark: true },
-    ],
-    image: {
-      src: "/work/cases/afeela/01.webp",
-      alt: "Afeela Model 1 configurator, paint, personalize, and live vehicle preview",
     },
   },
   {

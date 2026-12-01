@@ -61,7 +61,7 @@ export const iaa: CaseStudy = {
       id: "process",
       title: "Process",
       body: [
-        "I built a CGI language for the room: lineup, silhouette, material, interior, lamp, then dropped those stills onto the keynote wall so the conversation and the picture were the same object.",
+        "We built a CGI language for the room: lineup, silhouette, material, interior, lamp, then dropped those stills onto the keynote wall so the conversation and the picture were the same object.",
       ],
     },
     {

@@ -37,7 +37,7 @@ function buildNavItems(caseStudy: CaseStudy): CaseStudyNavItem[] {
     id: section.id,
     label: section.title,
   }));
-  const role = { id: "role", label: "My role" };
+  const role = { id: "role", label: "Our role" };
   const decisions =
     caseStudy.decisions.length > 0
       ? [{ id: "decisions", label: "Key decisions" }]
@@ -197,7 +197,7 @@ export function CaseStudyLayout({ caseStudy }: Props) {
             })()}
 
             <section id="role" className="case-study__role">
-              <h2>My role</h2>
+              <h2>Our role</h2>
               <div className="role-columns">
                 <div>
                   <h3>Owned</h3>
@@ -265,7 +265,7 @@ function MoreWork({ current }: { current: string }) {
             </div>
             <div className="frame-work__meta">
               <span className="frame-work__title">
-                <SwapLabel>{item.surfaceLine ?? item.cardTitle ?? item.title}</SwapLabel>
+                <SwapLabel>{item.cardTitle ?? item.title}</SwapLabel>
               </span>
               <span className="frame-work__role">{item.client.toUpperCase()}</span>
             </div>

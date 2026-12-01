@@ -43,7 +43,7 @@ export const alpic: CaseStudy = {
       title: "What we did",
       body: [
         "Tracks is where a team tests whether a coding agent can use their product, their tools, and their MCP servers. The first screen after login was an empty experiments page, and setup was hard to scan. The brand had a strong mountain, and too much colour to share between the marketing site and the product.",
-        "In two weeks I designed and built both in code. A clickable Tracks prototype for the experiment loop, and a homepage with a brand guide. The site and the product use the same mountain and the same colour rule.",
+        "In two weeks we designed and built both in code. A clickable Tracks prototype for the experiment loop, and a homepage with a brand guide. The site and the product use the same mountain and the same colour rule.",
       ],
       visualsLayout: "full",
       visuals: [

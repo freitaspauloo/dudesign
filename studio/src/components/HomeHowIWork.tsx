@@ -1,22 +1,7 @@
-import { sprintPromises, sprintWeeks } from "@/src/content/sprint";
+import { sprintPrinciples, sprintPromises } from "@/src/content/sprint";
 
-const items = [
-  sprintPromises[0],
-  sprintPromises[1],
-  sprintPromises[2],
-  {
-    title: "Ask first.",
-    body: sprintWeeks.week1[0].body,
-  },
-  {
-    title: "Show the tradeoffs.",
-    body: sprintWeeks.week1[1].body,
-  },
-  {
-    title: "Check in every day.",
-    body: sprintWeeks.daily,
-  },
-];
+/* Principles only. The step-by-step lives in "The sprint" further down. */
+const items = [...sprintPromises, ...sprintPrinciples];
 
 export function HomeHowIWork() {
   return (

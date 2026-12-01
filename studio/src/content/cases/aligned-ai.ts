@@ -84,16 +84,16 @@ export const alignedAi: CaseStudy = {
     },
     {
       id: "questions",
-      title: "Questions I had to answer",
+      title: "Questions we had to answer",
       body: ["[TODO: the questions. One per paragraph.]"],
     },
     {
       id: "process",
-      title: "How I worked",
+      title: "How we worked",
       body: [
-        "I mapped the core jobs: orient in the workspace, run an AI-assisted task, review output, and commit a result. Each step needed explicit trust UX, not bolted-on disclaimers, but structural clarity in the UI.",
+        "We mapped the core jobs: orient in the workspace, run an AI-assisted task, review output, and commit a result. Each step needed explicit trust UX, not bolted-on disclaimers, but structural clarity in the UI.",
         "Benchmark content was treated as product evidence, not a side project. The structure mirrors how users evaluate AI tools: capability, limits, and comparison points.",
-        "I prototyped key flows in code so product and engineering could react to real interaction, including scroll, focus, loading, and error states.",
+        "We prototyped key flows in code so product and engineering could react to real interaction, including scroll, focus, loading, and error states.",
       ],
     },
     {
@@ -116,7 +116,7 @@ export const alignedAi: CaseStudy = {
     },
     {
       id: "reflection",
-      title: "What I learned",
+      title: "What we learned",
       body: [
         "Instrument earlier usability sessions on the commit/review step, that's where trust breaks or holds, and we relied too much on internal review at first.",
       ],

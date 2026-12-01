@@ -67,14 +67,14 @@ export const afeela: CaseStudy = {
     },
     {
       id: "questions",
-      title: "Questions I had to answer",
+      title: "Questions we had to answer",
       body: ["[TODO: the questions. One per paragraph.]"],
     },
     {
       id: "process",
-      title: "How I worked",
+      title: "How we worked",
       body: [
-        "I mapped the purchase as a single path: Model 1, paint and packages, wrap library (including Sony IP), pricing, checkout, then ownership on the phone.",
+        "We mapped the purchase as a single path: Model 1, paint and packages, wrap library (including Sony IP), pricing, checkout, then ownership on the phone.",
         "The mobile app had to extend the 3D car, not shrink the website. Production countdown, rotate-in-3D, photo share, and video export are how owners show the car before it exists.",
       ],
     },
@@ -97,13 +97,13 @@ export const afeela: CaseStudy = {
     },
     {
       id: "learned",
-      title: "What I learned",
+      title: "What we learned",
       body: ["[TODO: what I would do differently.]"],
     },
     {
       id: "team",
       title: "Team",
-      body: ["Designed at xix3D. I did not own vehicle engineering, Sony IP licensing, payments, or order fulfillment."],
+      body: ["Designed at xix3D. We did not own vehicle engineering, Sony IP licensing, payments, or order fulfillment."],
     },
   ],
   cover: {

@@ -102,12 +102,37 @@ export function FramelineBitBar() {
     <div className="pv-bitbar">
       <div className="pv-bitbar__left">
         <FramelineMark className="pv-bitbar__mark" />
-        <span>Frameline</span>
+        <span>Frameline.ai</span>
         <BarIcon kind="heart" />
         <BarIcon kind="comment" />
         <BarIcon kind="bookmark" />
       </div>
       <BarIcon kind="next" />
+    </div>
+  );
+}
+
+/** Dark plate. The print stays intact. The link is the Notion site, not a subpage. */
+export function PrintPlate({
+  src,
+  source,
+  bar,
+}: {
+  src: string;
+  source: { href: string; label: string };
+  bar?: ReactNode;
+}) {
+  return (
+    <div className="pv-fill pv-tpl pv-tpl--ink pv-tpl--plate">
+      <div className="pv-plate pv-printplate">
+        <div className="pv-printplate__stage">
+          <img className="pv-printplate__img" src={assetPath(src)} alt="" />
+          <a className="pv-mood-link" href={source.href}>
+            {source.label}
+          </a>
+        </div>
+        {bar}
+      </div>
     </div>
   );
 }

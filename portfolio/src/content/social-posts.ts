@@ -295,6 +295,24 @@ Site de inspiração de design com posts do X e sites recentes.
 ${sheetReferenceCaption()}`,
     x: `Vibrant Design. Site de inspiração de design com posts do X e sites recentes.`,
   },
+  {
+    slug: "anonymous-pro",
+    number: "19",
+    title: "Anonymous Pro",
+    date: "2026-11-30",
+    kind: "process",
+    format: "Case",
+    channels: ["Instagram"],
+    visual: "Dark plate. Anonymous Pro specimen. Source is 72pt.app. 1080 × 1350.",
+    references: [...sheetReferences, ...sheetExampleSources],
+    linkedin: `Anonymous Pro.
+Monospace by Mark Simonson.
+
+https://72pt.app/pt-br
+
+${sheetReferenceCaption()}`,
+    x: `Anonymous Pro. https://72pt.app/pt-br`,
+  },
 ];
 
 export function getSocialPost(slug: string): SocialPost | undefined {

@@ -7,6 +7,7 @@ import {
   MoodboardMedia,
   PixelCoverTemplate,
   PlateTemplate,
+  PrintPlate,
   SourceLineTemplate,
   SourcePillTemplate,
   TitleCardTemplate,
@@ -79,6 +80,14 @@ function visualFor(post: SocialPost) {
           title="Vibrant Design"
           description="Site de inspiração de design com posts do X e sites recentes"
           media={<MoodboardMedia />}
+          bar={<FramelineBitBar />}
+        />
+      );
+    case "anonymous-pro":
+      return (
+        <PrintPlate
+          src="/posts/anonymous-pro-print.png"
+          source={{ href: "https://72pt.app/pt-br", label: "72pt.app" }}
           bar={<FramelineBitBar />}
         />
       );

@@ -61,6 +61,20 @@ export default async function SocialPostPage({ params }: PageProps) {
             <h1>{post.title}</h1>
             <p className="post-visual-note">{post.visual}</p>
 
+            {post.references?.length ? (
+              <>
+                <h2>References</h2>
+                <ul className="post-refs">
+                  {post.references.map((ref) => (
+                    <li key={ref.id}>
+                      <a href={ref.url}>{ref.name}</a>
+                      <span>{ref.url}</span>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : null}
+
             <h2>LinkedIn / Instagram</h2>
             <pre>{post.linkedin}</pre>
             <div className="post-actions">

@@ -45,3 +45,123 @@
 .pv-pixel-cover__dots circle {
   fill: currentColor;
 }
+
+/*
+  Final post. The print fills the title-card squircle with a thin white frame.
+*/
+.pv-titlecard__media:has(.pv-mood-frame) {
+  box-sizing: border-box;
+  padding: 2.4cqi;
+  background: #fff;
+}
+
+.pv-mood-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.pv-mood-print {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 1.8cqi;
+  background: #fff;
+}
+
+.pv-mood-link {
+  position: absolute;
+  left: 50%;
+  bottom: 1.1cqi;
+  transform: translateX(-50%);
+  padding: 1.35cqi 2.6cqi;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.42);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  font-family: var(--font-sans);
+  font-size: 4.2cqi;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #111;
+  text-decoration: none;
+}
+
+.pv-bitbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2.6cqi;
+  min-height: 3.4cqi;
+}
+
+.pv-bitbar__left {
+  display: flex;
+  align-items: center;
+  gap: 1.35cqi;
+  min-width: 0;
+}
+
+.pv-bitbar__mark {
+  width: 3.1cqi;
+  height: 3.1cqi;
+  display: block;
+  flex: none;
+}
+
+.pv-bitbar__left span {
+  font-family: var(--font-sans);
+  font-size: 2.15cqi;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.pv-bitbar__icon {
+  width: 2.7cqi;
+  height: 2.7cqi;
+  display: block;
+  flex: none;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.pv-bitbar__icon--next {
+  width: 3.3cqi;
+  height: 3.3cqi;
+}
+
+.post-refs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-refs li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--posts-line);
+}
+
+.post-refs a {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
+  color: var(--posts-title);
+  text-decoration: none;
+}
+
+.post-refs span {
+  font-size: 0.95rem;
+  color: var(--posts-body);
+}

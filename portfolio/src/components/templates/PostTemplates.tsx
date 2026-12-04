@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { assetPath } from "@/src/lib/asset-path";
 
 /** Fixed originals from the 2x chat photos. Notion photos are inspiration only. Export is 1080×1350. */
@@ -10,6 +11,8 @@ type SourceFadeProps = {
 type TitleCardProps = {
   title: string;
   description: string;
+  media?: ReactNode;
+  bar?: ReactNode;
 };
 
 type UrlProps = {
@@ -79,16 +82,48 @@ export function SourceFadeTemplate({ label, url }: SourceFadeProps) {
   );
 }
 
-export function TitleCardTemplate({ title, description }: TitleCardProps) {
+export function TitleCardTemplate({ title, description, media, bar }: TitleCardProps) {
   return (
     <div className="pv-fill pv-tpl pv-tpl--sheet">
       <div className="pv-titlecard">
-        <div className="pv-titlecard__media" />
+        <div className="pv-titlecard__media">{media}</div>
         <div className="pv-titlecard__copy">
           <h2>{title}</h2>
           <p>{description}</p>
+          {bar}
         </div>
       </div>
+    </div>
+  );
+}
+
+export function FramelineBitBar() {
+  return (
+    <div className="pv-bitbar">
+      <div className="pv-bitbar__left">
+        <FramelineMark className="pv-bitbar__mark" />
+        <span>Frameline</span>
+        <BarIcon kind="heart" />
+        <BarIcon kind="comment" />
+        <BarIcon kind="bookmark" />
+      </div>
+      <BarIcon kind="next" />
+    </div>
+  );
+}
+
+/** Cropped print, framed in the title card. Details stay; only the scale changes. */
+export function MoodboardMedia() {
+  return (
+    <div className="pv-mood-frame">
+      <img
+        className="pv-mood-print"
+        src={assetPath("/posts/moodboards-print.png")}
+        alt=""
+      />
+      <a className="pv-mood-link" href="https://vibrant.design/">
+        vibrant.design
+      </a>
     </div>
   );
 }
@@ -196,9 +231,29 @@ function DotWord({ text, lead = false }: { text: string; lead?: boolean }) {
   );
 }
 
-function FramelineMark() {
+function BarIcon({ kind }: { kind: "heart" | "comment" | "bookmark" | "next" }) {
   return (
-    <svg className="pv-pixel-cover__mark" viewBox="0 0 400 400" aria-hidden="true">
+    <svg className={`pv-bitbar__icon pv-bitbar__icon--${kind}`} viewBox="0 0 24 24" aria-hidden="true">
+      {kind === "heart" ? (
+        <path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4.6-7 9-7 9z" />
+      ) : null}
+      {kind === "comment" ? (
+        <path d="M6 6h12v8H9l-3 3z" />
+      ) : null}
+      {kind === "bookmark" ? <path d="M7 4h10v16l-5-3-5 3z" /> : null}
+      {kind === "next" ? (
+        <>
+          <circle cx="12" cy="12" r="9" />
+          <path d="M11 8l5 4-5 4" />
+        </>
+      ) : null}
+    </svg>
+  );
+}
+
+function FramelineMark({ className = "pv-pixel-cover__mark" }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 400 400" aria-hidden="true">
       <rect width="400" height="400" rx="88" fill="#0c0c0c" />
       <path
         d="M94 211.232C94.2139 214.334 94.0928 218.658 94.0937 221.835L94.1035 242.01C94.1043 242.8 94.0992 243.602 94.0937 244.412H94V286.386C94 297.159 102.953 305.892 113.998 305.892H150.83C155.373 306.03 159.965 305.9 164.829 305.874C184.226 305.771 197.766 308.329 213.008 294.587C215.696 291.913 217.433 289.859 219.377 286.635C230.63 267.983 222.342 241.265 200.051 235.307C193.92 233.669 185.936 234.113 179.541 234.158L151.681 234.204C142.499 234.203 128.522 234.767 120.099 232.318C112.215 230.025 102.881 223.592 98.1617 217.015C97.4832 216.069 94.5542 211.506 94 211.232Z"

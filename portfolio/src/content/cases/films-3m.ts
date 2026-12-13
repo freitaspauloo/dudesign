@@ -13,7 +13,7 @@ export const films3m: CaseStudy = {
   timeline: "2023 – 2025",
   team: "xix3D",
   roleTitle: "Product Designer",
-  tags: ["Retail tech", "Kiosk", "3D"],
+  tags: ["Automotive retail", "In-store software", "Dealer training"],
   skillsProven: [
     "Product UX for hardware + software",
     "Dealer and sales enablement systems",

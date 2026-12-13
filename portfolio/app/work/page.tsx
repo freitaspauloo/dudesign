@@ -40,7 +40,6 @@ export default function WorkPage() {
                     alt={caseStudy.cover.alt}
                     fit={coverFit}
                     video={caseStudy.cover.video}
-                    bonsai={caseStudy.slug === "conifer"}
                   />
                 </div>
                 <div className="frame-work__meta">

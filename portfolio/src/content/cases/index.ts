@@ -1,6 +1,7 @@
 import type { CaseStudy } from "../types";
 import { alignedAi } from "./aligned-ai";
 import { alpic } from "./alpic";
+import { brumby } from "./brumby";
 import { builtops } from "./builtops";
 import { conifer } from "./conifer";
 import { frameline } from "./frameline";
@@ -11,6 +12,7 @@ import { films3m } from "./films-3m";
 import { iaa } from "./iaa";
 
 export const allCases: CaseStudy[] = [
+  brumby,
   alpic,
   alignedAi,
   conifer,

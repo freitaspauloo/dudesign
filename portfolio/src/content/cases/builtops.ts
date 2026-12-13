@@ -14,7 +14,7 @@ export const builtops: CaseStudy = {
   timeline: "2024 – 2025",
   team: "Losani + engineering partners",
   roleTitle: "Product Designer",
-  tags: ["Enterprise B2B", "CMS + code", "Multi-stage rollout"],
+  tags: ["Enterprise B2B", "Web platform", "Multi-stage rollout"],
   skillsProven: [
     "Enterprise product systems",
     "Cross-functional leadership with PM and Eng",

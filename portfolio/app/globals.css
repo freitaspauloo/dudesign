@@ -35,6 +35,8 @@ body {
   --frame-body: #6b7280;
   --frame-meta: #8a8a8a;
   --frame-line: #ddddda;
+  --frame-aside-gap: clamp(2rem, 4vw, 3.5rem);
+  --t-frame-section: clamp(1.875rem, 3.2vw, 2.75rem);
   --frame-media: #dedede;
   --frame-border: rgb(0 0 0 / 0.1);
   --case-accent: #e8622a;
@@ -4397,7 +4399,7 @@ a.frame-hero__company {
   color: var(--frame-ink-soft);
 }
 
-.frame-contact a {
+.frame-contact a:not(.btn) {
   color: inherit;
 }
 
@@ -4446,6 +4448,248 @@ a.frame-hero__company {
 .frame-engagement__track h4,
 .frame-feedback p {
   font-family: var(--font-suisse), "Suisse Int'l", sans-serif;
+}
+
+/* Facts strip between the startup and enterprise cards: plain columns on hairlines. */
+.work-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--frame-aside-gap);
+  margin: clamp(1.5rem, 4vw, 3.5rem) 0;
+  padding: clamp(1.75rem, 3vw, 2.5rem) 0;
+  border-top: 1px solid var(--frame-line);
+  border-bottom: 1px solid var(--frame-line);
+}
+
+.work-facts__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.work-facts dt {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--t-meta);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--frame-meta);
+}
+
+.work-facts dd {
+  margin: 0;
+  max-width: 26rem;
+  font-size: var(--t-body);
+  line-height: 1.55;
+  color: var(--frame-body);
+}
+
+.work-facts dd.work-facts__figure {
+  font-size: var(--t-frame-section);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--frame-title);
+}
+
+@media (max-width: 1100px) {
+  .work-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .work-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Homepage work as context cards: media left, the story right. */
+.frame-work.work-cards {
+  display: block;
+}
+
+.work-cards__list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.work-card {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  border: 1px solid #ececec;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 300ms ease;
+}
+
+.work-card:hover,
+.work-card:focus-visible {
+  border-color: var(--frame-title);
+}
+
+.work-card:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.work-card__media.frame-work__media {
+  /* Same shape as the covers, so nothing is cropped or letterboxed. */
+  aspect-ratio: var(--thumb-ratio);
+  height: auto;
+  align-self: start;
+  border: 0;
+  border-right: 1px solid #ececec;
+}
+
+.work-card__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.work-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.work-card__logos {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.6rem;
+  padding-top: 0.5rem;
+}
+
+.work-card__logos img {
+  display: block;
+  height: 1rem;
+  width: auto;
+  max-width: 5rem;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.6;
+}
+
+.work-card__logos img.is-mark {
+  height: 1.35rem;
+  max-width: 1.6rem;
+}
+
+.work-card__logos img.is-badge {
+  height: 1.15rem;
+  max-width: 3rem;
+}
+
+.work-card__name {
+  margin: 0;
+  font-family: var(--font-suisse), "Suisse Int'l", sans-serif;
+  font-size: var(--t-frame-section);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--frame-title);
+}
+
+.work-card__meta,
+.work-card__category,
+.work-card__tags li {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--t-meta);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.work-card__meta {
+  color: var(--frame-meta);
+  white-space: nowrap;
+}
+
+/* The client's public number: funding for startups, revenue for the big ones. */
+.work-card__stat {
+  margin: 1rem 0 0;
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--t-small);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--frame-title);
+}
+
+.work-card__category {
+  margin: 0.5rem 0 0;
+  color: var(--frame-meta);
+}
+
+.work-card__summary {
+  margin: 1.25rem 0 0;
+  max-width: 34rem;
+  font-size: var(--t-body);
+  line-height: 1.6;
+  color: var(--frame-body);
+}
+
+.work-card__foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 2rem;
+}
+
+.work-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-card__tags li {
+  padding: 0.4rem 0.55rem;
+  background: #f0f0f0;
+  color: var(--frame-ink);
+  letter-spacing: 0.1em;
+}
+
+/* Just the arrow, pinned bottom right. The whole card is the link. */
+.work-card__cta {
+  display: inline-flex;
+  flex-shrink: 0;
+  margin-left: auto;
+  color: var(--frame-title);
+}
+
+.work-card__cta .btn-arrow {
+  width: 20px;
+  height: 20px;
+  transform: rotate(45deg);
+}
+
+.work-card:hover .work-card__cta .btn-arrow,
+.work-card:focus-visible .work-card__cta .btn-arrow {
+  transform: rotate(45deg) translate(2px, -2px);
+}
+
+@media (max-width: 1100px) {
+  .work-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .work-card__media.frame-work__media {
+    border-right: 0;
+    border-bottom: 1px solid #ececec;
+  }
 }
 
 @media print {

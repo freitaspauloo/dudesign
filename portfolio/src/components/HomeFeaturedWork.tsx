@@ -1,6 +1,5 @@
-import { homeFeaturedProjects } from "@/src/content/home";
-import { FrameWorkGrid } from "./FrameWorkGrid";
+import { HomeWorkCards } from "./HomeWorkCards";
 
 export function HomeFeaturedWork() {
-  return <FrameWorkGrid projects={homeFeaturedProjects} />;
+  return <HomeWorkCards />;
 }

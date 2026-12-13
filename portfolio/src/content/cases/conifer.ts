@@ -14,10 +14,9 @@ export const conifer: CaseStudy = {
   displayTitle: "Message Conifer. It picks the model.",
   metaLabel: "Chat",
   year: "2026",
-  timeline: "Sep – Nov 2026",
   team: "Conifer (YC S26)",
   roleTitle: "Product Designer",
-  tags: ["Agent UX", "Product", "Built in code"],
+  tags: ["Developer tools", "Product design", "Agent UX"],
   skillsProven: ["Developer-tool UX", "Product narrative", "Interface in code"],
   role: {
     owned: [
@@ -168,9 +167,10 @@ export const conifer: CaseStudy = {
     },
   ],
   cover: {
-    src: `${base}/chat.png`,
-    alt: "Conifer chat with a refactor reply from Kimi K3 on Together",
-    fit: "contain",
+    src: `${base}/reel-poster.webp`,
+    video: `${base}/reel.mp4`,
+    alt: "Conifer highlights: the pixel bonsai, the chat, the route receipt, the Captain, review, and limits",
+    fit: "cover",
   },
   logos: [{ src: "/work/logos/conifer.svg", alt: "Conifer" }],
   published: true,

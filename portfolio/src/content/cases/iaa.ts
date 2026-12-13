@@ -13,7 +13,7 @@ export const iaa: CaseStudy = {
   timeline: "2023 – 2025",
   team: "xix3D",
   roleTitle: "Product Designer",
-  tags: ["CGI", "Event", "Automotive"],
+  tags: ["Automotive", "Event", "Visual system"],
   skillsProven: [
     "CGI and motion for live events",
     "Multi-brand visual systems",

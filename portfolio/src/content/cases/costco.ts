@@ -13,7 +13,7 @@ export const costco: CaseStudy = {
   timeline: "2023 – 2025",
   team: "xix3D",
   roleTitle: "Product Designer",
-  tags: ["Packaging", "Brand", "Retail"],
+  tags: ["Retail", "Packaging design", "Brand"],
   skillsProven: [
     "Packaging and brand systems",
     "Retail craft at volume",

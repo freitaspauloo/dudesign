@@ -13,7 +13,7 @@ export const ford: CaseStudy = {
   timeline: "2023 – 2025",
   team: "xix3D",
   roleTitle: "Product Designer",
-  tags: ["Automotive", "Configurator", "Dealer tools"],
+  tags: ["Automotive", "Dealer experience", "Aftermarket program"],
   skillsProven: [
     "End-to-end product design",
     "Configurator UX",

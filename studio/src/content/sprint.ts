@@ -39,7 +39,7 @@ export const sprintPrinciples = [
 ];
 
 export const sprintBelief = {
-  line: "The interface shouldn't take a quarter.",
+  line: `One sprint. Two weeks. ${site.price}.`,
   body: `So we run AI Product Sprints: two weeks, ${site.price}, shipped in the product.`,
   steps: ["Fit call", "Day 1 questions", "Surface in staging"],
 };

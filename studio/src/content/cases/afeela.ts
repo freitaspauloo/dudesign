@@ -15,7 +15,7 @@ export const afeela: CaseStudy = {
   timeline: "2023 – 2025",
   team: "Designed at xix3D",
   roleTitle: "Product Designer",
-  tags: ["EV", "Configurator", "Mobile"],
+  tags: ["Automotive", "E-commerce UX", "Vehicle personalization"],
   skillsProven: [
     "End-to-end product design",
     "3D visualization UX",

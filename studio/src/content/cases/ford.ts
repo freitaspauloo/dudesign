@@ -15,7 +15,7 @@ export const ford: CaseStudy = {
     "A dealer-level customization program: configurator, installer academy and order updates in one journey.",
   team: "Designed at xix3D",
   roleTitle: "Product Designer",
-  tags: ["Automotive", "Configurator", "Dealer tools"],
+  tags: ["Automotive", "Dealer experience", "Aftermarket program"],
   skillsProven: [
     "End-to-end product design",
     "Configurator UX",

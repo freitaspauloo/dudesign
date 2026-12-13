@@ -14,10 +14,9 @@ export const alpic: CaseStudy = {
   displayTitle: "The first experiment should feel obvious.",
   metaLabel: "MCP product",
   year: "2026",
-  timeline: "2 weeks",
   team: "Alpic",
   roleTitle: "Product Designer",
-  tags: ["Agent UX", "Brand", "Prototype in code"],
+  tags: ["AI infrastructure", "Product design", "Brand system"],
   skillsProven: ["Product UX", "Brand systems", "Prototyping in code"],
   role: {
     owned: [

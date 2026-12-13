@@ -17,7 +17,7 @@ export const alignedAi: CaseStudy = {
   timeline: "2025 – 2026",
   team: "Aligned AI",
   roleTitle: "Product Designer",
-  tags: ["AI workspace", "Trust UX", "Shipped in code"],
+  tags: ["Consumer AI", "Product design", "Shipped to production"],
   skillsProven: [
     "AI and agent UX design",
     "Accessibility and trust UX",

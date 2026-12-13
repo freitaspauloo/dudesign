@@ -42,13 +42,13 @@ export function ProposalSection() {
       </div>
       <div className="frame-proposal__copy">
         <h2 id="proposal-heading">
-          We get the product ready to launch, raise, and look like the company
-          you are pitching. Two weeks, in the product.
+          We design the one part of your product that has to be clear, and
+          build it in your code. Two weeks, from kickoff to staging.
         </h2>
         <div className="frame-proposal__meter">
           <div className="frame-proposal__meter-labels">
-            <span>Kickoff</span>
-            <span>In the product</span>
+            <span>Day 1 · Kickoff</span>
+            <span>Day 14 · In staging</span>
           </div>
           <div className="frame-proposal__meter-track" aria-hidden="true">
             <span />

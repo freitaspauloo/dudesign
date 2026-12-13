@@ -1,7 +1,7 @@
 import { site } from "./site";
 
-/** Dark band. Studio lines already used on the offer. Not a client quote. */
+/** Dark band: the offer in one line. Not a client quote. */
 export const feedback = {
-  statement: "The interface shouldn't take a quarter.",
-  source: `Two weeks, ${site.price}. Shipped in the product.`,
+  statement: `One sprint. Two weeks. ${site.price}.`,
+  source: "Fixed price and fixed scope. A clickable prototype in week one, production UI in staging by day 14.",
 };

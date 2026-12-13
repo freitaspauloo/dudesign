@@ -15,7 +15,7 @@ export const films3m: CaseStudy = {
     "A real-time 3D wrap visualizer for the showroom floor, with the dealer portal and training around it.",
   team: "Designed at xix3D",
   roleTitle: "Product Designer",
-  tags: ["Retail tech", "Kiosk", "3D"],
+  tags: ["Automotive retail", "In-store software", "Dealer training"],
   skillsProven: [
     "Product UX for hardware + software",
     "Dealer and sales enablement systems",

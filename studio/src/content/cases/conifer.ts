@@ -107,7 +107,7 @@ export const conifer: CaseStudy = {
   cover: {
     src: `${base}/reel-poster.webp`,
     video: `${base}/reel.mp4`,
-    alt: "Conifer highlights: the pixel bonsai, the chat, the route receipt, the Captain, review, and limits",
+    alt: "Conifer highlights: the bonsai loader, a chat answered, the review benchmark, and subscription handoff",
     fit: "cover",
   },
   logos: [{ src: "/work/logos/conifer.svg", alt: "Conifer" }],

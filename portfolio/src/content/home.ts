@@ -123,7 +123,7 @@ export const homeFeaturedProjects: HomeFeaturedProject[] = [
     image: {
       src: "/work/cases/conifer/reel-poster.webp",
       video: "/work/cases/conifer/reel.mp4",
-      alt: "Conifer highlights: the pixel bonsai, the chat, the route receipt, the Captain, review, and limits",
+      alt: "Conifer highlights: the bonsai loader, a chat answered, the review benchmark, and subscription handoff",
     },
   },
   {
